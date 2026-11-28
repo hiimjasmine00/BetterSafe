@@ -6,7 +6,7 @@
         "mac": "2.2091",
         "ios": "2.2091"
     },
-    "version": "v1.2.5",
+    "version": "v1.2.6",
     "id": "hiimjustin000.better_safe",
     "name": "Better Safe",
     "developer": "hiimjasmine00",
@@ -38,7 +38,10 @@
         }
     },
     "dependencies": {
-        "hiimjustin000.demons_in_between": ">=v1.7.0"
+        "hiimjustin000.demons_in_between": {
+            "version": ">=v1.7.0",
+            "required": false
+        }
     },
     "resources": {
         "sprites": [
