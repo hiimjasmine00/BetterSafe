@@ -1,7 +1,7 @@
 # Better Safe Changelog
 
 ## v1.2.6 (2026-11-28)
-- Remove Demons In Between dependecy
+- Remove Demons In Between dependency
 
 ## v1.2.5 (2026-11-27)
 - Ported to Geometry Dash v2.209 / Geode SDK v6.0.0
