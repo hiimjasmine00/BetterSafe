@@ -19,18 +19,18 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-  publish:
-    name: Publish mod
-    runs-on: ubuntu-latest
-    needs: ['release']
-    environment:
-      name: publish
-      url: ${{ steps.mod-publish.outputs.url }}
+  # publish:
+  #   name: Publish mod
+  #   runs-on: ubuntu-latest
+  #   needs: ['release']
+  #   environment:
+  #     name: publish
+  #     url: ${{ steps.mod-publish.outputs.url }}
 
-    steps:
-      - uses: actions/checkout@v7
+  #   steps:
+  #     - uses: actions/checkout@v7
 
-      - uses: hiimjasmine00/release-geode-mod/publish@main
-        id: mod-publish
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+  #     - uses: hiimjasmine00/release-geode-mod/publish@main
+  #       id: mod-publish
+  #       with:
+  #         token: ${{ secrets.GITHUB_TOKEN }}
